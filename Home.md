@@ -9,7 +9,10 @@ The mmw-prominsk-expansion-trader is a market configuration for community server
 
 Your DayZ server needs these mods:
 
-* The Prominsk map.
-* The DayZ Expansion mods.
-* The Rax Content Pack mod.
-* The Rax Content Pack Trader mod.
+* [Prominsk Exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781260078)
+* [Rax Content Pack Exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781779850)
+* [Rax Content Pack Trader Exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3809865533)
+* [DayZ Expansion Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
+* [DayZ Expansion Licensed](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322)
+* [DayZ Editor Loader](https://steamcommunity.com/workshop/filedetails/?id=2276010135)
+
