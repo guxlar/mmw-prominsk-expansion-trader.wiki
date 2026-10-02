@@ -5,13 +5,38 @@ The mmw-prominsk-expansion-trader is a market configuration for community server
 * configuration files for DayZ Expansion (server folders _profiles/ExpansionMod_ and _mpmissions/empty.Prominsk/expansion_)
 * buildings to be loaded on the Prominsk map using the DayZ Editor Loader (server folder _mpmissions/empty.Prominsk/EditorFiles_)
 
-# Requirements
+# Prominsk game levels
 
-Your DayZ server needs these mods:
+You can configure the DayZ server with different game levels. Each level has its own Profiles folder and its own mission. Current Prominsk Levels are:
 
-* [Prominsk Exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781260078)
-* [Rax Content Pack Exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781779850)
-* [DayZ Expansion Bundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)
-* [DayZ Expansion Licensed](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322)
-* [DayZ Editor Loader](https://steamcommunity.com/workshop/filedetails/?id=2276010135)
+* **Easy Prominsk**: Includes traders, a small amount of AI (animals, infected), normal loot, and normal weather.
+* **Hardcore Prominsk**: Higher number of AI (animals, infected), decreased loot, weather with strong events.
+
+## Required mods for all game levels
+
+* @CF
+* @Dabs Framework
+* @DayZ-Expansion-Bundle
+* @DayZ-Expansion-Licensed
+* @GRW ER7 Gauss Rifle
+* @Prominsk_exp
+* @RaxContentPack_exp
+* @VPPAdminTools
+
+## Easy Prominsk mods
+
+For this game level your DayZ server needs only the required mods.
+
+## Hardcore Prominsk mods
+
+For this game level your DayZ server needs these additional mods:
+
+* @Admirals Parachute Mod
+* @Airborne AI
+* @Crocodile
+* @DayZ Shark
+* @Namalsk Island
+* @Namalsk Survival
+
+
 
