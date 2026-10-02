@@ -1,4 +1,4 @@
-# Welcome to mmw-prominsk-expansion-trader
+# Welcome to the Expansion Trader for Prominsk
 
 The mmw-prominsk-expansion-trader is a market configuration for community servers that use the Prominsk map with DayZ Expansion. This configuration includes: 
 
