@@ -25,7 +25,7 @@ You can configure the DayZ server with different game levels. Each level has its
 
 ## Easy Prominsk mods
 
-For this game level your DayZ server needs only the required mods.
+For this game level your DayZ server needs only the required mods. The mission files are in the folder _/mpmissions/easy.Prominsk_ and the profile configurations are in the folder _profiles_EASY_ 
 
 ## Hardcore Prominsk mods
 
@@ -38,5 +38,4 @@ For this game level your DayZ server needs these additional mods:
 * @Namalsk Island
 * @Namalsk Survival
 
-
-
+The mission files are in the folder _/mpmissions/harcore.Prominsk_ and the profile configurations are in the folder _profiles_HARDCORE_ 
