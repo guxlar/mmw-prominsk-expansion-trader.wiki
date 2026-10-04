@@ -22,7 +22,6 @@ You can configure the DayZ server with different game levels. Each level has its
 * [GRW ER7 Gauss Rifle](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
 * [Prominsk_exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781260078)
 * [RaxContentPack_exp](https://steamcommunity.com/sharedfiles/filedetails/?id=3781779850)
-* [VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)
 
 ## Easy Prominsk mods
 
