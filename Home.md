@@ -38,4 +38,4 @@ For this game level your DayZ server needs these additional mods:
 * [Namalsk Island](https://steamcommunity.com/sharedfiles/filedetails/?id=2289456201)
 * [Namalsk Survival](https://steamcommunity.com/sharedfiles/filedetails/?id=2289461232)
 
-The mission files are in the folder _/mpmissions/harcore.Prominsk_ and the profile configurations are in the folder _profiles_HARDCORE_ 
+The mission files are in the folder _/mpmissions/hardcore.Prominsk_ and the profile configurations are in the folder _profiles_HARDCORE_ 
